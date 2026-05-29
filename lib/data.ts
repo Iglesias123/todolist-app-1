@@ -16,3 +16,10 @@ export let assignments = [
     dueDate: "2026-05-03",
   },
 ];
+export let users: { id: number; [key: string]: any }[] = [
+  {
+    id: 1,
+    name: "Jessica",
+    email: "jessica@example.com",
+  },
+];

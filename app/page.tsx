@@ -1,15 +1,5 @@
-import { Button } from "@/components/ui/button";
+import { redirect } from "next/navigation";
 
-export default function Home(){
-  return(
-    <div>
-      <h1>This is button components from shadcn/ui</h1>
-      <Button 
-      variant="outline"
-      className="bg-red-400 border-2 border-gray-700 hover:bg-red-200 cursor-pointer"
-      >
-        Button
-        </Button>
-    </div>
-  )
+export default function Home() {
+  redirect("/login");
 }
